@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@types/k6':
-        specifier: 2.0.0
-        version: 2.0.0
+        specifier: 2.4.1
+        version: 2.4.1
       esbuild:
         specifier: 0.28.1
         version: 0.28.1
@@ -176,8 +176,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@types/k6@2.0.0':
-    resolution: {integrity: sha512-ztO2fVOAQxtCpF6VWTn8O6FW6Z4DpjhY+XvD2GpCe/+fAfekD45bQ+vrM0B0C0c5ajLpVgWTMlLu9dKZ1nI+wg==}
+  '@types/k6@2.4.1':
+    resolution: {integrity: sha512-kzF2cGnkZJML9Nk2hIgU0d2gdCvuT5Ux/7pk3bw/rd5i5RaqbO3N28l+eFcF+vHJOwU5HoYC7LP2idtmQhi4SQ==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -389,7 +389,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.1':
     optional: true
 
-  '@types/k6@2.0.0': {}
+  '@types/k6@2.4.1': {}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     optional: true

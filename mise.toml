@@ -1,7 +1,7 @@
 [tools]
 # 各 tool の version を指定することで、mise install 実行時に環境が整う
 node = "26.5.0"
-k6 = "2.1.0"
+k6 = "2.4.0"
 pnpm = "11"
 
 # `mise run <task>` で実行するとシェルの PATH 設定（mise activate/shims）に

@@ -12,7 +12,7 @@
     "test:stress": "k6 run tests/stress/demo-stress-test.ts"
   },
   "devDependencies": {
-    "@types/k6": "2.0.0",
+    "@types/k6": "2.4.1",
     "esbuild": "0.28.1",
     "typescript": "7.0.2"
   }
