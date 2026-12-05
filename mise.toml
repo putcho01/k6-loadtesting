@@ -2,7 +2,7 @@
 # 各 tool の version を指定することで、mise install 実行時に環境が整う
 node = "26.5.0"
 k6 = "2.1.0"
-pnpm = "11"
+pnpm = "12"
 
 # `mise run <task>` で実行するとシェルの PATH 設定（mise activate/shims）に
 # 依存せず、mise が管理するバージョンの node/k6/pnpm を使って実行できる。
